@@ -20,21 +20,21 @@ Below are the steps taken to initialize and organize our collaborative environme
 ### 1. Repository Creation
 We initialized a public repository named `SE-LAB-EX-1` with a detailed description and an automated `.gitignore` file for environment hygiene.
 <p align="center">
-  <img src="new-repo.png" width="800">
+  <img src="images/new-repo.png" width="800">
 </p>
 
 ### 2. Secure Authentication (SSH Setup)
 To securely interact with the GitHub remote, we generated an Ed25519 SSH key pair and added the public key to our GitHub accounts.
 
 <p align="center">
-  <img src="1.png" width="800">
+  <img src="images/1.png" width="800">
 </p>
 <p align="center">
-  <img src="2.png" width="800">
+  <img src="images/2.png" width="800">
 </p>
 <!-- ![SSH Key Verified](3.png) -->
 <p align="center">
-  <img src="3.png" width="800">
+  <img src="images/3.png" width="800">
 </p>
 
 ### 3. Cloning the Repository
@@ -42,7 +42,7 @@ Once the repository was set up and authentication was configured, we cloned the 
 <!-- ![Git Clone](2.5.png) -->
 
 <p align="center">
-  <img src="2.5.png" width="800">
+  <img src="images/2.5.png" width="800">
 </p>
 
 ### 4. Team Collaboration
@@ -50,7 +50,7 @@ To enable concurrent development, team members were added as collaborators with 
 <!-- ![Invite Collaborator](invite-collaborator.png) -->
 
 <p align="center">
-  <img src="invite-collaborator.png" width="800">
+  <img src="images/invite-collaborator.png" width="800">
 </p>
 ### 5. Project Management
 We utilized GitHub Projects to create a Kanban-style board for tracking tasks from "Backlog" to "Done."
@@ -78,19 +78,19 @@ We used multiple meaningful branches to manage our development process:
 Branches were created locally to isolate development work:
 <!-- ![Branch Creation Commands](4.newBranch1.png) -->
 <p align="center">
-  <img src="4.newBranch1.png" width="800">
+  <img src="images/4.newBranch1.png" width="800">
 </p>
 
 #### Remote and Local Branch Overview
 <!-- ![Branches Screenshot](git-branches.png) -->
 <p align="center">
-  <img src="git-branches.png" width="800">
+  <img src="images/git-branches.png" width="800">
 </p>
 
 #### Branch Protection
 <!-- ![Branches Protections](branch-protection.png) -->
 <p align="center">
-  <img src="branch-protection.png" width="800">
+  <img src="images/branch-protection.png" width="800">
 </p>
 
 ---
@@ -139,7 +139,7 @@ During development we encountered multiple merge conflicts while integrating bra
   5. After verifying the functionality, we staged the resolved file and committed the merge.
 
 <p align="center">
-  <img src="9.3.conflict.png" width="800">
+  <img src="images/9.3.conflict.png" width="800">
 </p>
 
 ---
@@ -157,11 +157,11 @@ During development we encountered multiple merge conflicts while integrating bra
   5. After resolving the conflicts, we staged and committed the result.
 
 <p align="center">
-  <img src="9.1conflict.png" width="800">
+  <img src="images/9.1conflict.png" width="800">
 </p>
 
 <p align="center">
-  <img src="9.2conflict.png" width="800">
+  <img src="images/9.2conflict.png" width="800">
 </p>
 
 ---
@@ -180,19 +180,19 @@ During development we encountered multiple merge conflicts while integrating bra
   6. Finally, we pushed the resolved commit to the remote repository.
 
 <p align="center">
-  <img src="conflict on dev.png" width="800">
+  <img src="images/conflict-on-dev.png" width="800">
 </p>
 
 <p align="center">
-  <img src="conflict on feature.png" width="800">
+  <img src="images/conflict-on-feature.png" width="800">
 </p>
 
 <p align="center">
-  <img src="resolving.png" width="800">
+  <img src="images/resolving.png" width="800">
 </p>
 
 <p align="center">
-  <img src="resolving-and-push.png" width="800">
+  <img src="images/resolving-and-push.png" width="800">
 </p>
 
 ## Protected Branch
