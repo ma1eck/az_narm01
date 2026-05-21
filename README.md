@@ -19,39 +19,22 @@ Below are the steps taken to initialize and organize our collaborative environme
 
 ### 1. Repository Creation
 We initialized a public repository named `SE-LAB-EX-1` with a detailed description and an automated `.gitignore` file for environment hygiene.
-<p align="center">
-  <img src="images/new-repo.png" width="800">
-</p>
+![Repository Creation](new-repo.png)
 
 ### 2. Secure Authentication (SSH Setup)
 To securely interact with the GitHub remote, we generated an Ed25519 SSH key pair and added the public key to our GitHub accounts.
-
-<p align="center">
-  <img src="images/1.png" width="800">
-</p>
-<p align="center">
-  <img src="images/2.png" width="800">
-</p>
-<!-- ![SSH Key Verified](3.png) -->
-<p align="center">
-  <img src="images/3.png" width="800">
-</p>
+![SSH Key Generation](1%20(2).png)
+![Adding SSH Key to GitHub](2.png)
+![SSH Key Verified](3.png)
 
 ### 3. Cloning the Repository
 Once the repository was set up and authentication was configured, we cloned the repository to our local machines.
-<!-- ![Git Clone](2.5.png) -->
-
-<p align="center">
-  <img src="images/2.5.png" width="800">
-</p>
+![Git Clone](2.5.png)
 
 ### 4. Team Collaboration
 To enable concurrent development, team members were added as collaborators with direct write access.
-<!-- ![Invite Collaborator](invite-collaborator.png) -->
+![Invite Collaborator](invite-collaborator.png)
 
-<p align="center">
-  <img src="images/invite-collaborator.png" width="800">
-</p>
 ### 5. Project Management
 We utilized GitHub Projects to create a Kanban-style board for tracking tasks from "Backlog" to "Done."
 ![Project Creation Settings](project-creation-settings.png)
@@ -76,22 +59,10 @@ We used multiple meaningful branches to manage our development process:
 
 #### Branch Creation
 Branches were created locally to isolate development work:
-<!-- ![Branch Creation Commands](4.newBranch1.png) -->
-<p align="center">
-  <img src="images/4.newBranch1.png" width="800">
-</p>
+![Branch Creation Commands](4.newBranch1.png)
 
 #### Remote and Local Branch Overview
-<!-- ![Branches Screenshot](git-branches.png) -->
-<p align="center">
-  <img src="images/git-branches.png" width="800">
-</p>
-
-#### Branch Protection
-<!-- ![Branches Protections](branch-protection.png) -->
-<p align="center">
-  <img src="images/branch-protection.png" width="800">
-</p>
+![Branches Screenshot](git-branches.png)
 
 ---
 
@@ -119,81 +90,23 @@ The project includes **over 30 meaningful commits**. Each commit represents a sp
 ---
 
 ## Conflict Resolution
+During development, we resolved at least **two merge conflicts** manually.
 
-During development we encountered multiple merge conflicts while integrating branches. These conflicts happened because different branches modified the same sections of code or project files. We resolved them manually using Git and the VS Code Merge Editor.
+### Conflict 1: TaskCard Component Merge
+- **Context**: While merging changes from a remote `feature` branch into our local `dev` branch, a conflict arose in the `frontend/src/TaskCard.jsx` file.
+- **Cause**: Both the incoming change and the current version had modifications to the `TaskCard` component, including different state management for editing and styling adjustments.
+- **Resolution**: We used the VS Code merge editor to compare and combine the changes. The "Accept Incoming Change" and "Accept Current Change" options were used to selectively integrate the desired code, ensuring all functionality and styling were preserved. The merge was then committed.
+    ![TaskCard Conflict Merge](9.1conflict.png)
+    ![TaskCard Conflict Resolution](9.2conflict.png)
 
----
-
-### Conflict 1: Component Code Conflicts
-
-#### 1. Column.jsx Conflict
-
-- **File:** `frontend/src/Column.jsx`
-- **Cause:** Both branches modified the column deletion logic and button behavior. One version introduced a `confirmDeleteCol` handler and additional button attributes, while the other version had a different structure for the delete button.
-
-- **Resolution Process:**
-  1. Git reported the conflict when attempting to merge branches.
-  2. VS Code displayed the conflict markers and opened the **Merge Editor**.
-  3. We reviewed **Current Change** and **Incoming Change**.
-  4. We combined the correct event handler (`confirmDeleteCol`) with the appropriate JSX structure.
-  5. After verifying the functionality, we staged the resolved file and committed the merge.
-
-<p align="center">
-  <img src="images/9.3.conflict.png" width="800">
-</p>
+### Conflict 2: Column Component Merge
+- **Context**: Another conflict occurred in `frontend/src/Column.jsx`.
+- **Cause**: This conflict involved the `handleMoveNote` function and associated component structure, with differences in how events and component re-renders were managed.
+- **Resolution**: Similar to the previous conflict, the VS Code merge editor was used. We carefully reviewed the "Incoming Change" (likely from another branch or remote) against the "Current Change" in our working branch. The resolution involved selecting the correct logic for the `handleMoveNote` function and the surrounding JSX to ensure the drag-and-drop functionality remained robust. The merge was then committed.
+    ![Column Conflict Merge](9.3conflict.png)
+- **Evidence**: See commit `f7d2181` (*merge: Resolve merge conflicts and return dev to a working commit*).
 
 ---
-
-#### 2. TaskCard.jsx Conflict
-
-- **File:** `frontend/src/TaskCard.jsx`
-- **Cause:** Both branches introduced changes to the task editing logic. The incoming version added `useState` hooks for editing tasks (`isEditing`, `editedTask`), while the current version already contained fields such as `title`, `description`, and `due_date`.
-
-- **Resolution Process:**
-  1. The merge produced conflict markers inside the component.
-  2. Using the **VS Code Merge Editor**, we inspected both implementations.
-  3. We kept the new state-management logic for editing while preserving the existing task properties.
-  4. The combined implementation allowed editing functionality without losing existing task fields.
-  5. After resolving the conflicts, we staged and committed the result.
-
-<p align="center">
-  <img src="images/9.1conflict.png" width="800">
-</p>
-
-<p align="center">
-  <img src="images/9.2conflict.png" width="800">
-</p>
-
----
-
-### Conflict 2: Branch Merge Conflict (dev vs feature)
-
-- **Files affected:** Multiple project files
-- **Cause:** While merging the `feature` branch into `dev`, Git detected conflicts because both branches modified overlapping parts of the project.
-
-- **Resolution Process:**
-  1. Git displayed a conflict message during the merge attempt.
-  2. We opened the conflicted files in VS Code.
-  3. The merge editor highlighted **Current**, **Incoming**, and **Result** sections.
-  4. We manually reviewed each difference and selected the correct code blocks.
-  5. After resolving all conflicts we staged the files and committed the merge.
-  6. Finally, we pushed the resolved commit to the remote repository.
-
-<p align="center">
-  <img src="images/conflict-on-dev.png" width="800">
-</p>
-
-<p align="center">
-  <img src="images/conflict-on-feature.png" width="800">
-</p>
-
-<p align="center">
-  <img src="images/resolving.png" width="800">
-</p>
-
-<p align="center">
-  <img src="images/resolving-and-push.png" width="800">
-</p>
 
 ## Protected Branch
 The **main branch is protected** to enforce code quality.
