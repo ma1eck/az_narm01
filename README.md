@@ -136,6 +136,27 @@ Rules applied:
 
 ---
 
+## Pull Request Workflow
+
+To maintain code quality and protect the `main` branch, all completed changes were merged through Pull Requests rather than being pushed directly. After finishing and testing features in the `dev` branch, we opened a Pull Request to merge `dev` into `main`.
+
+### 1. Opening the Pull Request
+
+Once development on the `dev` branch was complete, GitHub detected the difference between `dev` and `main` and provided the **Compare & pull request** option. This allowed us to review the proposed changes before merging.
+![Compare & Pull Request](images/pull_request.1.jpg)
+
+### 2. Merging the Pull Request
+
+After verifying the branch changes and ensuring the project was ready for release, we used the **Merge pull request** option to integrate the `dev` branch into `main`.
+![Merge Pull Request](images/pull_request.2.jpg)
+
+### 3. Merge Commit Confirmation
+
+After the merge was completed, GitHub created a merge commit to record the integration of the Pull Request into the protected `main` branch.
+![Merge Commit Message](images/pull_request.3.jpg)
+
+---
+
 ## Continuous Deployment (GitHub Actions)
 
 We implemented a CI/CD pipeline using GitHub Actions. Every push to the `main` branch triggers an automated build and deployment to GitHub Pages.
