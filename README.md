@@ -1,86 +1,86 @@
-# SE-LAB-EX-1: Kanban Task Manager
+# SE-LAB-EX-1: مدیر وظایف کانبان (Kanban Task Manager)
 
-## Project Description
+## توضیحات پروژه
 
-This project is a web-based application developed as part of the Software Engineering lab. The goal of the project is to implement a collaborative development workflow using Git and GitHub while building a functional frontend application. The app is a Kanban-style task manager built with React and Vite.
-
----
-
-## Team Members
-
-| Name                       | Student ID |
-| :------------------------- | :--------- |
-| Amirhossein Malekmohammadi | 401106577  |
-| Mehrazin Malekghasemi      | 401100539  |
+این پروژه یک برنامه مبتنی بر وب است که به عنوان بخشی از آزمایشگاه مهندسی نرم‌افزار توسعه یافته است. هدف این پروژه پیاده‌سازی یک گردش کار توسعه مشارکتی با استفاده از Git و GitHub در حین ساخت یک برنامه فرانت‌اند کاربردی است. این برنامه یک مدیر وظایف به سبک کانبان است که با React و Vite ساخته شده است.
 
 ---
 
-## Github Repository
+## اعضای تیم
 
-Below are the steps taken to initialize and organize our collaborative environment:
+| نام                | شماره دانشجویی |
+| :----------------- | :------------- |
+| امیرحسین ملک‌محمدی | 401106577      |
+| مهرآذین ملک‌قاسمی  | 401100539      |
 
-### 1. Repository Creation
+---
 
-We initialized a public repository named `SE-LAB-EX-1` with a detailed description and an automated `.gitignore` file for environment hygiene.
+## مخزن گیت‌هاب (Github Repository)
+
+در ادامه مراحل طی شده برای راه‌اندازی و سازماندهی محیط مشارکتی ما آمده است:
+
+### ۱. ایجاد مخزن
+
+ما یک مخزن عمومی به نام `SE-LAB-EX-1` با توضیحات دقیق و یک فایل خودکار `.gitignore` برای بهداشت محیط توسعه (environment hygiene) راه‌اندازی کردیم.
 ![Repository Creation](images/new-repo.png)
 
-### 2. Secure Authentication (SSH Setup)
+### ۲. احراز هویت ایمن (تنظیمات SSH)
 
-To securely interact with the GitHub remote, we generated an Ed25519 SSH key pair and added the public key to our GitHub accounts.
+برای تعامل ایمن با ریموت گیت‌هاب، ما یک جفت کلید SSH از نوع Ed25519 تولید کردیم و کلید عمومی را به حساب‌های گیت‌هاب خود اضافه کردیم.
 ![SSH Key Generation](<images/1%20(2).png>)
 ![Adding SSH Key to GitHub](images/2.png)
 ![SSH Key Verified](images/3.png)
 
-### 3. Cloning the Repository
+### ۳. کلون کردن مخزن
 
-Once the repository was set up and authentication was configured, we cloned the repository to our local machines.
+پس از راه‌اندازی مخزن و پیکربندی احراز هویت، مخزن را در سیستم‌های محلی خود کلون کردیم.
 ![Git Clone](images/2.5.png)
 
-### 4. Team Collaboration
+### ۴. همکاری تیمی
 
-To enable concurrent development, team members were added as collaborators with direct write access.
+برای امکان توسعه همزمان، اعضای تیم به عنوان همکار (collaborator) با دسترسی نوشتن مستقیم اضافه شدند.
 ![Invite Collaborator](images/invite-collaborator.png)
 
-### 5. Project Management
+### ۵. مدیریت پروژه
 
-We utilized GitHub Projects to create a Kanban-style board for tracking tasks from "Backlog" to "Done."
+ما از پروژه‌های گیت‌هاب (GitHub Projects) برای ایجاد یک برد به سبک کانبان برای پیگیری وظایف از «Backlog» تا «Done» استفاده کردیم.
 ![Project Creation Settings](images/project-creation-settings.png)
 ![Project Overview](images/project-overview.png)
 ![Project Boards](images/project-boards.png)
 
-**Repository Link:** https://github.com/MehrazinM/SE-LAB-EX-1
-**Deployed App (Github Pages):** https://mehrazinm.github.io/SE-LAB-EX-1/
+**لینک مخزن:** https://github.com/MehrazinM/SE-LAB-EX-1
+**برنامه مستقر شده (Github Pages):** https://mehrazinm.github.io/SE-LAB-EX-1/
 
 ---
 
-## Project Development Process
+## فرآیند توسعه پروژه
 
-### Branch Structure
+### ساختار برنچ‌ها
 
-We used multiple meaningful branches to manage our development process:
+ما از چندین برنچ با نام‌گذاری معنادار برای مدیریت فرآیند توسعه خود استفاده کردیم:
 
-- **main**: Production/stable branch (protected).
-- **dev**: Development branch for integration.
-- **feature**: Used for new functional features.
-- **hotfix**: Used for urgent bug fixes.
-- **setup/vite-react**: Initial project setup and component architecture.
-- **gh-pages**: Automated deployment branch.
+- **main**: برنچ پروداکشن/پایدار (محافظت شده).
+- **dev**: برنچ توسعه برای ادغام (integration).
+- **feature**: برای ویژگی‌های عملکردی جدید استفاده شد.
+- **hotfix**: برای رفع باگ‌های فوری استفاده شد.
+- **setup/vite-react**: راه‌اندازی اولیه پروژه و معماری کامپوننت‌ها.
+- **gh-pages**: برنچ استقرار خودکار.
 
-#### Branch Creation
+#### ایجاد برنچ
 
-Branches were created locally to isolate development work:
+برنچ‌ها به صورت محلی برای ایزوله کردن کار توسعه ایجاد شدند:
 ![Branch Creation Commands](images/4.newBranch1.png)
 
-#### Remote and Local Branch Overview
+#### نمای کلی برنچ‌های محلی و ریموت
 
 ![Branches Screenshot](images/git-branches.png)
 
 ---
 
-### .gitignore Usage
+### استفاده از .gitignore
 
-We used a `.gitignore` file to ensure that unnecessary files like `node_modules`, build logs, and environment variables are not tracked.
-Key ignored items:
+ما از یک فایل `.gitignore` استفاده کردیم تا اطمینان حاصل کنیم که فایل‌های غیرضروری مانند `node_modules`، لاگ‌های بیلد و متغیرهای محیطی رهگیری (track) نمی‌شوند.
+موارد نادیده گرفته شده کلیدی:
 
 - `node_modules/`
 - `dist/`
@@ -89,124 +89,128 @@ Key ignored items:
 
 ---
 
-## Commit Strategy
+## استراتژی کامیت
 
-The project includes **over 30 meaningful commits**. Each commit represents a specific logical change in the project following the **Atomic Commit** principle.
+این پروژه شامل **بیش از ۳۰ کامیت معنادار** است. هر کامیت نشان‌دهنده یک تغییر منطقی خاص در پروژه است که از اصل **کامیت اتمی (Atomic Commit)** پیروی می‌کند.
 
-| Hash      | Commit Message                              | Description                                 |
-| :-------- | :------------------------------------------ | :------------------------------------------ |
-| `e3b57c1` | chore: initialize Vite + React project      | Set up the base project structure.          |
-| `5c46a16` | feat: add column component                  | Created the core UI for the Kanban columns. |
-| `0af3a04` | feat: making changes stored at localStorage | Added persistence for task data.            |
-| `73bef8c` | feature: add drag and drop of tasks         | Implemented core Kanban functionality.      |
-| `eaeb28a` | frontend: style: correct bg color           | UI refinement for light/dark mode.          |
+| هش (Hash) | پیام کامیت                                  | توضیحات                                              |
+| :-------- | :------------------------------------------ | :--------------------------------------------------- |
+| `e3b57c1` | chore: initialize Vite + React project      | ساختار پایه پروژه راه‌اندازی شد.                     |
+| `5c46a16` | feat: add column component                  | رابط کاربری اصلی برای ستون‌های کانبان ایجاد شد.      |
+| `0af3a04` | feat: making changes stored at localStorage | ماندگاری (persistence) برای داده‌های وظایف اضافه شد. |
+| `73bef8c` | feature: add drag and drop of tasks         | عملکرد اصلی کانبان پیاده‌سازی شد.                    |
+| `eaeb28a` | frontend: style: correct bg color           | اصلاح رابط کاربری برای حالت تاریک/روشن.              |
 
 ---
 
-## Conflict Resolution
+## حل تعارض (Conflict Resolution)
 
-During development, we resolved at least **two merge conflicts** manually.
+در طول توسعه، ما حداقل **دو تعارض ادغام (merge conflict)** را به صورت دستی حل کردیم.
 
-### Conflict 1: TaskCard Component Merge
+### تعارض ۱: ادغام کامپوننت TaskCard
 
-- **Context**: While merging changes from a remote `feature` branch into our local `dev` branch, a conflict arose in the `frontend/src/TaskCard.jsx` file.
-- **Cause**: Both the incoming change and the current version had modifications to the `TaskCard` component, including different state management for editing and styling adjustments.
-- **Resolution**: We used the VS Code merge editor to compare and combine the changes. The "Accept Incoming Change" and "Accept Current Change" options were used to selectively integrate the desired code, ensuring all functionality and styling were preserved. The merge was then committed.
+- **زمینه**: هنگام ادغام تغییرات از یک برنچ `feature` ریموت به برنچ `dev` محلی ما، تعارضی در فایل `frontend/src/TaskCard.jsx` به وجود آمد.
+- **علت**: هم تغییر ورودی و هم نسخه فعلی دارای تغییراتی در کامپوننت `TaskCard` بودند، از جمله مدیریت وضعیت متفاوت برای ویرایش و تنظیمات استایل.
+- **راه‌حل**: ما از ویرایشگر ادغام VS Code برای مقایسه و ترکیب تغییرات استفاده کردیم. از گزینه‌های "Accept Incoming Change" و "Accept Current Change" برای ادغام انتخابی کد مورد نظر استفاده شد، تا اطمینان حاصل شود که تمام عملکردها و استایل‌ها حفظ شده‌اند. سپس ادغام کامیت شد.
   ![TaskCard Conflict Merge](images/9.1conflict.png)
   ![TaskCard Conflict Resolution](images/9.2conflict.png)
 
-### Conflict 2: Column Component Merge
+### تعارض ۲: ادغام کامپوننت Column
 
-- **Context**: Another conflict occurred in `frontend/src/Column.jsx`.
-- **Cause**: This conflict involved the `handleMoveNote` function and associated component structure, with differences in how events and component re-renders were managed.
-- **Resolution**: Similar to the previous conflict, the VS Code merge editor was used. We carefully reviewed the "Incoming Change" (likely from another branch or remote) against the "Current Change" in our working branch. The resolution involved selecting the correct logic for the `handleMoveNote` function and the surrounding JSX to ensure the drag-and-drop functionality remained robust. The merge was then committed.
+- **زمینه**: تعارض دیگری در `frontend/src/Column.jsx` رخ داد.
+- **علت**: این تعارض شامل تابع `handleMoveNote` و ساختار کامپوننت مرتبط با آن بود، با تفاوت‌هایی در نحوه مدیریت رویدادها و رندر مجدد کامپوننت.
+- **راه‌حل**: مشابه تعارض قبلی، از ویرایشگر ادغام VS Code استفاده شد. ما با دقت "تغییر ورودی" (احتمالاً از یک برنچ یا ریموت دیگر) را در برابر "تغییر فعلی" در برنچ کاری خود بررسی کردیم. راه‌حل شامل انتخاب منطق صحیح برای تابع `handleMoveNote` و کدهای JSX اطراف آن بود تا اطمینان حاصل شود که عملکرد کشیدن و رها کردن (drag-and-drop) قوی باقی می‌ماند. سپس ادغام کامیت شد.
   ![Column Conflict Merge](images/9.3.conflict.png)
-- **Evidence**: See commit `f7d2181` (_merge: Resolve merge conflicts and return dev to a working commit_).
+- **مدرک**: کامیت `f7d2181` را ببینید (_merge: Resolve merge conflicts and return dev to a working commit_).
 
 ---
 
-## Protected Branch
+## برنچ محافظت شده (Protected Branch)
 
-The **main branch is protected** to enforce code quality.
-Rules applied:
+**برنچ main برای اعمال کیفیت کد، محافظت شده است**.
+قوانین اعمال شده:
 
-- **Direct push disabled**: No code can be pushed directly to `main`.
-- **Pull Request required**: All changes must go through a PR from `dev`.
-- **Status checks**: Deployment workflows must pass before merging.
+- **پوش مستقیم غیرفعال است**: هیچ کدی نمی‌تواند مستقیماً روی `main` پوش شود.
+- **نیاز به Pull Request**: تمام تغییرات باید از طریق یک PR از برنچ `dev` انجام شوند.
+- **بررسی‌های وضعیت**: ورک‌فلوهای استقرار باید قبل از ادغام با موفقیت پاس شوند.
 
 ---
 
-## Pull Request Workflow
+## گردش کار درخواست کشش (Pull Request Workflow)
 
-To maintain code quality and protect the `main` branch, all completed changes were merged through Pull Requests rather than being pushed directly. After finishing and testing features in the `dev` branch, we opened a Pull Request to merge `dev` into `main`.
+برای حفظ کیفیت کد و محافظت از برنچ `main`، تمام تغییرات تکمیل شده به جای اینکه مستقیماً پوش شوند، از طریق Pull Request ها ادغام شدند. پس از اتمام و تست ویژگی‌ها در برنچ `dev`، ما یک Pull Request باز کردیم تا `dev` را در `main` ادغام کنیم.
 
-### 1. Opening the Pull Request
+### ۱. باز کردن Pull Request
 
-Once development on the `dev` branch was complete, GitHub detected the difference between `dev` and `main` and provided the **Compare & pull request** option. This allowed us to review the proposed changes before merging.
+زمانی که توسعه در برنچ `dev` کامل شد، گیت‌هاب تفاوت بین `dev` و `main` را تشخیص داد و گزینه **Compare & pull request** را ارائه کرد. این به ما اجازه داد تا تغییرات پیشنهادی را قبل از ادغام بررسی کنیم.
 ![Compare & Pull Request](images/pull_request.1.jpg)
 
-### 2. Merging the Pull Request
+### ۲. ادغام Pull Request
 
-After verifying the branch changes and ensuring the project was ready for release, we used the **Merge pull request** option to integrate the `dev` branch into `main`.
+پس از تأیید تغییرات برنچ و اطمینان از آماده بودن پروژه برای انتشار، از گزینه **Merge pull request** برای ادغام برنچ `dev` در `main` استفاده کردیم.
 ![Merge Pull Request](images/pull_request.2.jpg)
 
-### 3. Merge Commit Confirmation
+### ۳. تأیید کامیت ادغام
 
-After the merge was completed, GitHub created a merge commit to record the integration of the Pull Request into the protected `main` branch.
+پس از اتمام ادغام، گیت‌هاب یک کامیت ادغام ایجاد کرد تا ادغام Pull Request در برنچ محافظت شده `main` را ثبت کند.
 ![Merge Commit Message](images/pull_request.3.jpg)
 
 ---
 
-## Continuous Deployment (GitHub Actions)
+## استقرار مداوم (Continuous Deployment) با GitHub Actions
 
-We implemented a CI/CD pipeline using GitHub Actions. Every push to the `main` branch triggers an automated build and deployment to GitHub Pages.
+ما یک پایپ‌لاین CI/CD با استفاده از GitHub Actions پیاده‌سازی کردیم. هر پوش به برنچ `main` یک بیلد و استقرار خودکار در GitHub Pages را آغاز (trigger) می‌کند.
 
-Key Workflow Commits:
+کامیت‌های کلیدی ورک‌فلو:
 
-- `60f1ce9`: add deploy workflow
-- `8c18428`: update workflow with vite.dev/guide
+- `60f1ce9`: افزودن ورک‌فلوی استقرار (add deploy workflow)
+- `8c18428`: بروزرسانی ورک‌فلو با vite.dev/guide
 
 ---
 
-## Lab Questions
+## سوالات آزمایشگاه
 
-### 1. What is the `.git` folder?
+### ۱. پوشه .git چیست؟
 
-The `.git` folder is a hidden directory at the root of a project that acts as the repository's database. It stores all version control information, including commit history, branch pointers, configuration settings, and the object database.
+پوشه `.git` یک دایرکتوری مخفی در ریشه یک پروژه است که به عنوان دیتابیس مخزن عمل می‌کند. این پوشه تمام اطلاعات کنترل نسخه، از جمله تاریخچه کامیت‌ها، اشاره‌گرهای برنچ‌ها، تنظیمات پیکربندی و دیتابیس اشیا (object database) را ذخیره می‌کند.
 
-- **Creation**: It is created using the `git init` command or automatically when running `git clone`.
+- **ایجاد**: این پوشه با استفاده از دستور `git init` یا به طور خودکار هنگام اجرای `git clone` ایجاد می‌شود.
 
-### 2. Meaning of "Atomic" in Commits and Pull Requests?
+### ۲. معنی "اتمی" (Atomic) در کامیت‌ها و Pull Request ها چیست؟
 
-- **Atomic Commit**: A commit that contains only one logical change (e.g., just adding a button, not fixing a bug AND adding a button). This makes it easier to roll back changes without losing unrelated work.
-- **Atomic Pull Request**: A PR that focuses on a single feature or fix. It should be small enough to be easily reviewed but complete enough to be functional.
+- **کامیت اتمی (Atomic Commit)**: کامیتی که تنها شامل یک تغییر منطقی است (مثلاً فقط افزودن یک دکمه، نه رفع یک باگ _و_ افزودن یک دکمه). این کار بازگردانی تغییرات را بدون از دست دادن کارهای نامرتبط آسان‌تر می‌کند.
+- **Pull Request اتمی (Atomic Pull Request)**: یک PR که روی یک ویژگی یا اصلاح واحد تمرکز دارد. باید به اندازه کافی کوچک باشد تا به راحتی بررسی شود، اما به اندازه کافی کامل باشد تا عملکردی باشد.
 
-### 3. Differences: `fetch`, `pull`, `merge`, `rebase`, `cherry-pick`
+### ۳. تفاوت‌ها: fetch, pull, merge, rebase, cherry-pick
 
-- **fetch**: Downloads changes from the remote without merging them into your local code.
-- **pull**: Combines `fetch` and `merge`. It downloads changes and immediately integrates them.
-- **merge**: Combines the history of two branches by creating a "merge commit."
-- **rebase**: Moves the entire history of a branch onto the tip of another, creating a linear history.
-- **cherry-pick**: Applies the changes from a specific single commit from one branch to another.
+- **fetch**: تغییرات را از ریموت دانلود می‌کند بدون اینکه آن‌ها را در کد محلی شما ادغام کند.
+- **pull**: ترکیبی از `fetch` و `merge` است. تغییرات را دانلود کرده و بلافاصله ادغام می‌کند.
+- **merge**: تاریخچه دو برنچ را با ایجاد یک "کامیت ادغام" (merge commit) ترکیب می‌کند.
+- **rebase**: کل تاریخچه یک برنچ را به نوک (tip) برنچ دیگر منتقل می‌کند و یک تاریخچه خطی ایجاد می‌کند.
+- **cherry-pick**: تغییرات یک کامیت واحد و خاص را از یک برنچ به برنچ دیگر اعمال می‌کند.
 
-### 4. Differences: `reset`, `revert`, `restore`, `switch`, `checkout`
+### ۴. تفاوت‌ها: reset, revert, restore, switch, checkout
 
-- **reset**: Moves the branch pointer to a previous commit (can delete history).
-- **revert**: Creates a _new_ commit that undoes the changes of a previous commit (safe for shared history).
-- **restore**: Used to undo changes in the working directory or staging area for specific files.
-- **switch**: A modern command specifically for changing branches.
-- **checkout**: An older, multi-purpose command used to switch branches or restore files.
+- **reset**: اشاره‌گر برنچ را به یک کامیت قبلی منتقل می‌کند (می‌تواند تاریخچه را حذف کند).
+- **revert**: یک کامیت _جدید_ ایجاد می‌کند که تغییرات یک کامیت قبلی را خنثی می‌کند (برای تاریخچه مشترک ایمن است).
+- **restore**: برای لغو تغییرات در دایرکتوری کاری (working directory) یا ناحیه stage برای فایل‌های خاص استفاده می‌شود.
+- **switch**: یک دستور مدرن که به طور خاص برای تغییر برنچ‌ها استفاده می‌شود.
+- **checkout**: یک دستور قدیمی‌تر و چندمنظوره که برای تغییر برنچ‌ها یا بازیابی فایل‌ها استفاده می‌شود.
 
-### 5. What is Stage (Index) and `stash`?
+### ۵. منظور از Stage (Index) و stash چیست؟
 
-- **Stage (Index)**: A middle ground between the working directory and the repository. Files added here via `git add` are prepared for the next commit.
-- **stash**: A command that "hides" or saves your uncommitted changes temporarily so you can switch branches without committing unfinished work. You can bring them back later using `git stash pop`.
+- **ناحیه Stage (Index)**: یک حد واسط بین دایرکتوری کاری و مخزن است. فایل‌هایی که از طریق `git add` به اینجا اضافه می‌شوند، برای کامیت بعدی آماده هستند.
+- **stash**: دستوری که تغییرات کامیت نشده شما را به طور موقت "پنهان" یا ذخیره می‌کند تا بتوانید بدون کامیت کردن کارهای ناتمام، برنچ‌ها را تغییر دهید. بعداً می‌توانید آن‌ها را با استفاده از `git stash pop` بازگردانید.
 
-### 6. Concept of Snapshot vs Commit
+### ۶. مفهوم Snapshot در مقابل Commit
 
-Git does not store "diffs" (changes between files) like older systems. Instead, it takes a **Snapshot** of what all your files look like at that moment. A **Commit** is the object that points to this snapshot, including metadata like the author, date, and parent commit.
+گیت مانند سیستم‌های قدیمی‌تر "تفاوت‌ها" (diffs - تغییرات بین فایل‌ها) را ذخیره نمی‌کند. در عوض، در آن لحظه یک **تصویر لحظه‌ای (Snapshot)** از ظاهر تمام فایل‌های شما می‌گیرد. یک **Commit** شیئی (object) است که به این تصویر لحظه‌ای اشاره می‌کند و شامل متادیتاهایی مانند نویسنده، تاریخ و کامیت والد است.
 
-### 7. Local vs Remote Repository
+### ۷. مخزن محلی (Local) در مقابل ریموت (Remote)
 
-- **Local Repository**: Resides on your physical machine. You can commit, branch, and view history offline.
-- **Remote Repository**: Hosted on a server (like GitHub). It serves as a central hub for the team to share their snapshots via `push` and `pull`.
+- **مخزن محلی (Local Repository)**: روی ماشین فیزیکی شما قرار دارد. می‌توانید به صورت آفلاین کامیت کنید، برنچ بسازید و تاریخچه را مشاهده کنید.
+- **مخزن ریموت (Remote Repository)**: روی یک سرور (مانند گیت‌هاب) میزبانی می‌شود. این مخزن به عنوان یک هاب مرکزی برای تیم عمل می‌کند تا تصاویر لحظه‌ای خود را از طریق `push` و `pull` به اشتراک بگذارند.
+
+---
+
+## توجه: لطفا در نظر داشته باشید که تیم ما در لحظات آخر متوجه شد که readme باید به زبان فارسی باشد. تا قبل از آن readme پروژه به زبان انگلیسی نوشته شده بود و در ویدیو آزمایش نیز توضیحات روی آن فایل گفته شده.
