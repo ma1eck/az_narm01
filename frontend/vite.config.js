@@ -3,6 +3,6 @@ import react from "@vitejs/plugin-react";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/SE-LAB-EX-1/",
+  base: "/az_narm01/",
   plugins: [react()],
 });
